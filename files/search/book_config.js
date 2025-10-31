@@ -1,0 +1,1 @@
+var textForPages = [""," \r\nPACK \"JEUX ET DEFIS MENSUELS\" \r\nLe hérisson d’Europe\r\nSeptembre 2025\r\nAssociation ABEILocales, Tiphaine Coillot - reproduction interdite -"," \r\nPACK \"JEUX ET DEFIS MENSUELS\" \r\nLe hérisson d’Europe\r\nSeptembre 2025\r\nAssociation ABEILocales, Tiphaine Coillot - reproduction interdite -",""]
